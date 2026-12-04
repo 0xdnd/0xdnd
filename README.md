@@ -78,9 +78,9 @@ Cybersecurity specialist working on both sides: I attack lab environments to und
 
 ## Featured projects
 
-### [ZeroBox — CTF Tracker](https://github.com/0xdnd/ctf-tracker)
+### [ZeroBox — CTF Tracker](https://ctftracker.com/)
 
-A free, source-available (ZNSL 1.0) offline CTF tracker and 7-track exam simulator for Hack The Box, TryHackMe, OffSec Proving Grounds, and VulnHub (2,186 machines + 131 reverse shells). Track every machine from recon to root, use the [TJ Null OSCP list](https://ctftracker.com/tj-null-list/) and [OSCP points calculator](https://ctftracker.com/oscp-points-calculator/), and keep notes and loot privately in your browser or desktop app.
+A free, source-available (ZNSL 1.0) offline CTF tracker and 7-track exam simulator for Hack The Box, TryHackMe, OffSec Proving Grounds, and VulnHub (2,188 machines + 131 reverse shells). Track every machine from recon to root, use the [TJ Null OSCP list](https://ctftracker.com/tj-null-list/) and [OSCP points calculator](https://ctftracker.com/oscp-points-calculator/), and keep notes and loot privately in your browser or desktop app.
 
 [![GitHub Stars](https://img.shields.io/github/stars/0xdnd/ctf-tracker?style=flat-square&logo=github&color=F59E0B)](https://github.com/0xdnd/ctf-tracker/stargazers) [![GitHub Forks](https://img.shields.io/github/forks/0xdnd/ctf-tracker?style=flat-square&logo=github&color=38bdf8)](https://github.com/0xdnd/ctf-tracker/network/members) [![Latest Release](https://img.shields.io/github/v/release/0xdnd/ctf-tracker?style=flat-square&logo=github&color=10B981)](https://github.com/0xdnd/ctf-tracker/releases/latest)
 
